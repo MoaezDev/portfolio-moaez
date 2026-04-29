@@ -12,7 +12,16 @@ module.exports = {
     'plugin:jsx-a11y/recommended',
     'plugin:prettier/recommended',
   ],
-  ignorePatterns: ['dist', 'node_modules', '.husky', '*.config.js', '*.config.cjs', '*.config.ts'],
+  ignorePatterns: [
+    'dist',
+    'node_modules',
+    '.husky',
+    '*.config.js',
+    '*.config.cjs',
+    '*.config.ts',
+    '*.d.ts',
+    'vite.config.*',
+  ],
   parser: '@typescript-eslint/parser',
   parserOptions: {
     ecmaVersion: 'latest',

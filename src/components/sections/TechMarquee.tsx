@@ -42,10 +42,10 @@ const TECH: TechItem[] = [
   { Icon: FaCss3Alt, label: 'CSS3', color: 'text-[#1572B6]' },
 ];
 
-const Row = ({ aria }: { aria?: 'hidden' | undefined }) => (
-  <ul aria-hidden={aria} className="flex shrink-0 items-center gap-10 px-5">
+const Row = ({ duplicate = false }: { duplicate?: boolean }) => (
+  <ul aria-hidden={duplicate} className="flex shrink-0 items-center gap-10 px-5">
     {TECH.map(({ Icon, label, color }) => (
-      <li key={`${aria ?? 'main'}-${label}`} className="flex items-center gap-2.5">
+      <li key={`${duplicate ? 'dup' : 'main'}-${label}`} className="flex items-center gap-2.5">
         <Icon className={`h-6 w-6 shrink-0 ${color}`} />
         <span className="whitespace-nowrap text-sm font-medium text-night-200">{label}</span>
       </li>
@@ -72,12 +72,9 @@ const TechMarquee = () => (
     <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-32 bg-gradient-to-r from-night-950 to-transparent" />
     <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-32 bg-gradient-to-l from-night-950 to-transparent" />
 
-    <motion.div
-      variants={blurUp}
-      className="flex w-max animate-[marquee_38s_linear_infinite]"
-    >
+    <motion.div variants={blurUp} className="flex w-max animate-[marquee_38s_linear_infinite]">
       <Row />
-      <Row aria="hidden" />
+      <Row duplicate />
     </motion.div>
 
     <style>{`
