@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#293381" />
+      <stop offset="100%" stop-color="#5b73f1" />
+    </linearGradient>
+    <radialGradient id="halo" cx="0.2" cy="0.15" r="0.7">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)" />
+  <rect width="800" height="1000" fill="url(#halo)" />
+  <g fill="#ffffff" opacity="0.95">
+    <circle cx="400" cy="380" r="135" />
+    <path d="M180 920 C 180 720, 280 620, 400 620 C 520 620, 620 720, 620 920 Z" />
+  </g>
+  <g font-family="'Plus Jakarta Sans', 'Inter', sans-serif" fill="#ffffff" text-anchor="middle">
+    <text x="400" y="965" font-size="22" font-weight="600" opacity="0.85">
+      Replace src/assets/profile.svg with profile.jpg
+    </text>
+  </g>
+</svg>

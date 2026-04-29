@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(yarn install)",
+      "PowerShell(yarn add embla-carousel-react)"
+    ]
+  }
+}
